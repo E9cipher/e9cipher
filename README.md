@@ -5,11 +5,10 @@ Here are some ideas to get you started:-->
 
 
 - 👋 My name is **Enric, but I prefer to be called by my nick (E9cipher)**
-- 🔭 I’m currently working on **PHP webpages and LaTex**
-- 🌱 I’m currently learning **how to make graphics with TikZ**
+- 🔭 I’m currently working on **Learning nodes and improving my python**
+- 🌱 I’m currently learning **how to use classes and interface with the DOM**
 - 👯 I’m looking to collaborate on **the frontend of projects**
-- 🤔 I’m looking for help with **managing databases with MySQL**
-- 💬 Ask me about **HTML, CSS, SCSS and JavaScript (I'm still learning...)**
+- 🤔 I’m looking for help with **any new stuff I can learn**
+- 💬 Ask me about: **Anything frontend-related and python**
 - 📫 How to reach me: **Post a comment here**
 - 😄 Pronouns: **He/Him**
-- ⚡ Fun fact: **Why is "all together" written separated and "separated" is written all together?**
