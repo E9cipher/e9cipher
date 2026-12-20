@@ -5,7 +5,7 @@ Here are some ideas to get you started:-->
 
 
 - 👋 My name is **Enric, but I prefer to be called by my nick (E9cipher)**
-- 🔭 I’m currently working on **Learning typescript and improving my python**
-- 🌱 I’m currently learning **typescript and reactjs** and I want to learn **rust or c++**
+- 🔭 I’m currently working on **familiarizing with rust and low-level languages**
+- 🌱 I’m currently learning **rust and improving my typescript**
 - 🤔 I’m looking for help with **any new stuff I can learn**
 - 😄 Pronouns: **He/Him**
